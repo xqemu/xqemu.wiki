@@ -1,5 +1,5 @@
 ## Get XQEMU
-    git clone https://github.com/espes/xqemu.git
+    git clone https://github.com/xqemu/xqemu.git
 
 ## Compile XQEMU
 ### For Mac OS X
