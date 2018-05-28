@@ -1,5 +1,5 @@
-How to connect to an ftp server hosted inside xqemu
-===================================================
+Connect to an ftp server hosted inside xqemu
+============================================
 Writing files to your Xbox's HDD is currently a pain. It will be easy once the
 fatx driver has write capabilities, but until then you have the option of
 connecting over FTP to a server hosted inside xqemu.
