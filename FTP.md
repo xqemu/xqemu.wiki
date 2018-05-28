@@ -11,11 +11,9 @@ Run xqemu as normal, but add option to forward to port 21 inside VM as follows:
 It's assumed you're using Filezilla. If not, look for the respective settings in
 your client. Fire up Filezilla and set the following options:
 
-Filezilla > Settings > Connection > FTP > Active mode
-
-	Active mode IP, "Use tho following IP address:" 10.0.2.2
-
-	Make sure "Don't use external IP address on local connections." is NOT checked
+* Filezilla > Settings > Connection > FTP > Active mode
+  * Active mode IP, "Use tho following IP address:" 10.0.2.2
+  * Make sure "Don't use external IP address on local connections." is NOT checked
 
 Then create your new "Site" with IP address 127.0.0.1 and port 8081. Under Transfer Settings, check Active.
 
